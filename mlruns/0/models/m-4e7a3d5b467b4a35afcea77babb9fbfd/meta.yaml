@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/appam/OneDrive/Desktop/MLOpsNosqlprroject/mlruns/0/models/m-4e7a3d5b467b4a35afcea77babb9fbfd/artifacts
+creation_timestamp: 1753424728820
+experiment_id: '0'
+last_updated_timestamp: 1753424741136
+model_id: m-4e7a3d5b467b4a35afcea77babb9fbfd
+model_type: null
+name: linear_model
+source_run_id: f93afb27e9b04015bcbfaa85283fd110
+status: 2
+status_message: null

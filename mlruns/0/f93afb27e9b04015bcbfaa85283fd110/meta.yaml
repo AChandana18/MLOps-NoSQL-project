@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/appam/OneDrive/Desktop/MLOpsNosqlprroject/mlruns/0/f93afb27e9b04015bcbfaa85283fd110/artifacts
+end_time: 1753424741191
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f93afb27e9b04015bcbfaa85283fd110
+run_name: beautiful-ram-79
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753424728638
+status: 3
+tags: []
+user_id: appam
